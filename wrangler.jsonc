@@ -1,0 +1,8 @@
+{
+  "name": "cjswrenchturner",
+  "compatibility_date": "2026-12-01",
+  // Static site: everything is served from ./public
+  "assets": {
+    "directory": "./public"
+  }
+}
