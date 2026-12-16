@@ -48,6 +48,7 @@ p { margin: 0 0 1em; }
 .site-nav { display: flex; align-items: center; gap: 28px; }
 .site-nav a:not(.btn) { color: var(--text); text-decoration: none; font-weight: 600; font-size: .95rem; }
 .site-nav a:not(.btn):hover { color: var(--accent); }
+.site-nav a.nav-phone { color: var(--accent); font-weight: 800; white-space: nowrap; }
 .nav-toggle { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
 .nav-toggle .bar { display: block; width: 24px; height: 2px; background: var(--text); margin: 5px 0; }
 
